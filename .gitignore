@@ -1,0 +1,28 @@
+# Secrets / credentials — never commit real values
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+*token*
+
+# Loop control / runtime artifacts
+.stop
+*.log
+progress.*.md
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
