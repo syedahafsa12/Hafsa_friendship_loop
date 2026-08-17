@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "REPLACE_WITH_PROVIDER/REPLACE_WITH_MODEL",
+  "instructions": [
+    "friendship-loop-goal.md",
+    "progress.md"
+  ],
+  "mcp": {
+    "gmail": {
+      "type": "local",
+      "command": ["REPLACE_WITH_GMAIL_MCP_COMMAND"],
+      "enabled": false,
+      "environment": {
+        "GMAIL_CLIENT_ID": "${GMAIL_CLIENT_ID}",
+        "GMAIL_CLIENT_SECRET": "${GMAIL_CLIENT_SECRET}",
+        "GMAIL_REFRESH_TOKEN": "${GMAIL_REFRESH_TOKEN}"
+      }
+    }
+  },
+  "permission": {
+    "edit": "ask",
+    "bash": "ask",
+    "webfetch": "ask"
+  }
+}
